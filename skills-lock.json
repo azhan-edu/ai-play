@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "skills": {
+    "code-review-excellence": {
+      "source": "awesome-skills/code-review-skill",
+      "sourceType": "github",
+      "computedHash": "3dc4e88d4650173afd5218ee1de9a76c025ccb53a1794aaed0d0498f9196b51b"
+    },
+    "vercel-react-best-practices": {
+      "source": "vercel-labs/agent-skills",
+      "ref": "main",
+      "sourceType": "github",
+      "computedHash": "43ca6c197f8ec13055079da7053232d477068b03ca443f9ac1bc819b95cdd432"
+    }
+  }
+}
