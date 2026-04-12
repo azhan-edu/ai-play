@@ -1,0 +1,26 @@
+version: "2"
+type: frontend
+tech_stack:
+  - TypeScript
+  - Next.js (App Router)
+  - React 19
+  - Tailwind CSS v4
+routes:
+  - path: /
+    file: src/app/page.tsx
+    auth_required: false
+    description: Home page displaying a Hello World heading
+features:
+  - name: Hello World Display
+    description: Renders a centered "Hello World" heading with primary blue color, supporting light and dark mode
+    files:
+      - src/app/page.tsx
+      - src/app/globals.css
+    entry_route: /
+    user_interactions:
+      - View "Hello World" heading centered on screen
+      - See blue primary color (#2563eb light / #3b82f6 dark) applied to heading
+      - Experience dark mode styling when OS prefers dark color scheme
+    api_calls: []
+    auth_required: false
+known_limitations: []
